@@ -3,11 +3,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1791686915,
-        "narHash": "sha256-kfEDg0jGfQibLGARY+EvBFLsWj5H7F984dPDm4bGeVs=",
+        "lastModified": 1796554577,
+        "narHash": "sha256-ChdFh2FaLUeMCAyUVfPSJGaUrGWFhyWCivVG6/nz2Cc=",
         "ref": "refs/heads/main",
-        "rev": "2f2a376fdb2ad738bf55f693dd0b474b64bb0ab8",
-        "revCount": 6333,
+        "rev": "cbd6bd02f80547431d0e68b095f1d3ae4aeab201",
+        "revCount": 6344,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/end-4/dots-hyprland"
@@ -63,11 +63,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793895785,
-        "narHash": "sha256-4gV5Awc1kQXbugOS4SMkQXlEQQXorE9H+ey3/FnU42I=",
+        "lastModified": 1797604654,
+        "narHash": "sha256-2/Q6jrKJfFdnGSbqzBtFlmQd+NIKVVgpyDrVoQZV6GU=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "4db3d74452f668cedca53e4ba69f1116f72d937f",
+        "rev": "69e9ccedbb5d09a90bd0df5bf19ace5f4fe58851",
         "type": "github"
       },
       "original": {
